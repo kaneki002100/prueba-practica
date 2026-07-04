@@ -1,0 +1,128 @@
+#header{
+    background-color: green;
+    width: 100%;
+    height: 400px;
+}
+.logo img{
+    float: 30px;
+    left: 15px;
+    width: 250px;
+    height: 200px;
+}
+.titulo h1{
+    display: inline block;
+    text-align: left;
+}
+#escenario{
+    position: relative;
+}
+#cielo{
+    background-color: aqua;
+    width: 1950px;
+    height: 1100px;
+}
+.sol img{
+    position:absolute;
+    left: 1400px;
+    width: 300px;
+    height: 300px;
+
+}
+.nubes img{
+    position:relative;
+    z-index: 15px;
+    
+}
+.nube1{
+    position: absolute;
+    width: 540px;
+    height: 540px;
+    top: 100px;
+}
+.nube2{
+    width: 400px;
+    height: 400px;
+}
+.nube3{
+    width: 580px;
+    height: 580px;
+}
+.pajaros img{
+    position: absolute;
+    z-index: 15px;
+    
+}
+.pajaro1{
+    width: 400px;
+    height: 300px;
+    right: 10px;
+    
+
+}
+.pajaro2{
+    width: 400px;
+    height: 400px;
+    left: 15px;
+
+}
+
+
+.globo img{
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    right: 50px;
+}
+#montanas{
+    position: absolute;
+    z-index:40px ;
+}
+.montana1{
+    width: 700px;
+    height: 600px;
+}
+.montana2{
+    width: 700px;
+    height: 700px;
+    
+
+}
+.montana3{
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    
+
+}
+#bosque img{
+    position: relative;
+    z-index: 20px;
+}
+.arbol1{
+    width: 700px;
+    height: 700px;
+}
+.arbol2{
+    width: 400px;
+    height: 400px;
+}
+.arbol3{
+    width: 400px;
+    height: 400px;
+}
+.arbol4{
+    width: 400px;
+    height: 400px;
+}
+.arbusto1{
+    width: 400px;
+    height: 400px;
+}
+.arbusto2{
+    width: 400px;
+    height: 400px;
+    
+}
+
+
+
